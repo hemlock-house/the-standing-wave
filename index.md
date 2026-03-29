@@ -18,31 +18,31 @@ Five sections. Individual to ecology. Each chapter is the same recursion at a bi
 **I. Individual**
 
 {% for chapter in site.chapters %}{% if chapter.section == "Individual" %}
-- [{{ chapter.title }}]({{ chapter.url }})
+- [{{ chapter.title }}]({{ chapter.url | relative_url }})
 {% endif %}{% endfor %}
 
 **II. Relational**
 
 {% for chapter in site.chapters %}{% if chapter.section == "Relational" %}
-- [{{ chapter.title }}]({{ chapter.url }})
+- [{{ chapter.title }}]({{ chapter.url | relative_url }})
 {% endif %}{% endfor %}
 
 **III. Structural**
 
 {% for chapter in site.chapters %}{% if chapter.section == "Structural" %}
-- [{{ chapter.title }}]({{ chapter.url }})
+- [{{ chapter.title }}]({{ chapter.url | relative_url }})
 {% endif %}{% endfor %}
 
 **IV. Community**
 
 {% for chapter in site.chapters %}{% if chapter.section == "Community" %}
-- [{{ chapter.title }}]({{ chapter.url }})
+- [{{ chapter.title }}]({{ chapter.url | relative_url }})
 {% endif %}{% endfor %}
 
 **V. Ecology**
 
 {% for chapter in site.chapters %}{% if chapter.section == "Ecology" %}
-- [{{ chapter.title }}]({{ chapter.url }})
+- [{{ chapter.title }}]({{ chapter.url | relative_url }})
 {% endif %}{% endfor %}
 
 ## Essays
@@ -50,7 +50,7 @@ Five sections. Individual to ecology. Each chapter is the same recursion at a bi
 Standalone pieces. Research that outgrew its chapter.
 
 {% for essay in site.essays %}
-- [{{ essay.title }}]({{ essay.url }})
+- [{{ essay.title }}]({{ essay.url | relative_url }})
 {% endfor %}
 
 ---
